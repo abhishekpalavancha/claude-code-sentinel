@@ -1,0 +1,21 @@
+# Config contains API keys — never commit the real file
+config/tts.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Runtime files (all in /tmp — just in case)
+*.pid
+*.sock
+*.log
+
+# VSCode
+.vscode/
